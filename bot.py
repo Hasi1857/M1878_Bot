@@ -4,7 +4,7 @@ from mega import Mega
 import os
 import asyncio
 
-BOT_TOKEN = os.getenv("BOT_TOKEN")
+BOT_TOKEN = os.getenv("8587682532:AAEmsUW-TsDTjgvYsa99lxyZprLqP2chpdY")
 
 mega = Mega()
 m = mega.login()  # anonymous login
